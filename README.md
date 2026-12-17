@@ -4,8 +4,6 @@
 ### Next-Generation Bilingual Clinical Decision Support Assistant
 **Closed-Library Grounding • Verbatim Citation Verification • Deterministic Drug Safety • Bengali & Banglish Voice**
 
-[![CoU AI Hackathon 2026](https://img.shields.io/badge/CoU%20AI%20Hackathon-2026-teal?style=for-the-badge&logo=target)](https://github.com/cou-ai-hackathon26/team_Zero_Bugs_Zone)
-[![Team](https://img.shields.io/badge/Team-Zero__Bugs__Zone-blue?style=for-the-badge)](https://github.com/cou-ai-hackathon26/team_Zero_Bugs_Zone)
 [![Next.js](https://img.shields.io/badge/Next.js-15%20App%20Router-black?style=for-the-badge&logo=next.js)](https://nextjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-Modern_UI-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com)
@@ -45,7 +43,7 @@
 15. [Project Structure](#-project-structure)
 16. [Comprehensive Documentation Index](#-comprehensive-documentation-index)
 17. [🔗 External Resources, Model Weights & Guidelines](#-external-resources-model-weights--guidelines)
-18. [Hackathon & Team Credits](#-hackathon--team-credits)
+18. [License & Clinical Disclaimer](#-license--clinical-disclaimer)
 
 ---
 
@@ -417,8 +415,8 @@ To respect medical privacy and prevent unauthorized access:
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone https://github.com/cou-ai-hackathon26/team_Zero_Bugs_Zone.git
-cd team_Zero_Bugs_Zone
+git clone https://github.com/Farhadmu/docmate.git
+cd docmate
 npm install
 ```
 
@@ -604,16 +602,14 @@ Key frameworks, machine learning models, medical datasets, and protocols powerin
 
 ---
 
-## 🏆 Hackathon & Team Credits
+## 📄 License & Clinical Disclaimer
 
-Built with ❤️ for **CoU AI Hackathon 2026**:
-- **Organization**: [cou-ai-hackathon26](https://github.com/cou-ai-hackathon26)
-- **Team**: **Zero_Bugs_Zone**
-- **Repository**: [https://github.com/cou-ai-hackathon26/team_Zero_Bugs_Zone](https://github.com/cou-ai-hackathon26/team_Zero_Bugs_Zone)
+- **Repository**: [https://github.com/Farhadmu/docmate](https://github.com/Farhadmu/docmate)
+- **License**: See [LICENSE](LICENSE) for full terms.
 
-### Clinical & Academic Disclaimer
-*This project is submitted for evaluation and educational demonstration purposes under the hackathon guidelines. All patient data displayed within demo scenarios (`P-101`, `P-102`, `P-103`) is entirely synthetic and contains zero real Protected Health Information (PHI). Clinical guidelines are adapted from published public health protocols.*
+### Clinical & Educational Disclaimer
+*This project is built for clinical decision support research and educational demonstration purposes. All patient data displayed within demo scenarios (`P-101`, `P-102`, `P-103`) is entirely synthetic and contains zero real Protected Health Information (PHI). Clinical guidelines are adapted from published public health protocols.*
 
 <div align="center">
-  <sub>© 2026 Team Zero_Bugs_Zone • DocMate AI. All rights reserved.</sub>
+  <sub>© 2026 DocMate AI. All rights reserved.</sub>
 </div>
