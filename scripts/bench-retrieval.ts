@@ -1,6 +1,3 @@
-import { config } from 'dotenv';
-config();
-
 import { singleQueryHybridSearch } from '../src/lib/retrieval';
 
 async function runBenchmark() {

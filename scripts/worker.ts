@@ -1,6 +1,3 @@
-import { config } from 'dotenv';
-config();
-
 import { ingestionWorker } from '../src/workers/ingestion-worker';
 
 console.log('====================================================');

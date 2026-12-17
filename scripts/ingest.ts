@@ -1,7 +1,5 @@
 import fs from 'fs';
 import path from 'path';
-import { config } from 'dotenv';
-config();
 
 import { ingestionPipeline, IngestionInput } from '../src/lib/ingestion/pipeline';
 import { jobQueue } from '../src/lib/queue/job-queue';
